@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class wait {
+public class Start {
 
     private Scanner sc;
     /**
